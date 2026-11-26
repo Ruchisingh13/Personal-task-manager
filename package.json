@@ -1,0 +1,14 @@
+{
+  "name": "personal-task-manager",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "mobile",
+    "backend"
+  ],
+  "scripts": {
+    "dev:backend": "npm --workspace=backend run dev",
+    "dev:mobile": "npm --workspace=mobile start"
+  }
+}
+
