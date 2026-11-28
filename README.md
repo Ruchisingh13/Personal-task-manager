@@ -265,14 +265,4 @@ What `npm test` verifies in `mobile/`:
 
 ---
 
-## 12. Known Limitations
-
-- **No Database Foreign Key on `Task.userId`:** Task ownership is enforced in API handlers via `session.user.id`, without a PostgreSQL foreign key to `user.id`, to preserve compatibility with any pre-auth test rows.
-- **Idempotency Scope:** `Idempotency-Key` deduplication is implemented for task creation (`POST /api/tasks`), not `PATCH` updates.
-- **No Email Delivery:** Email verification (`requireEmailVerification: false`) and password-reset emails are not enabled since no mail provider is configured.
-- **Task Fields:** Tasks currently store `title`, `description`, and `status` (`PENDING`, `IN_PROGRESS`, `COMPLETED`) without separate priority or due-date columns.
-- **Integration Test Prerequisite:** Running `backend` integration tests requires a reachable PostgreSQL instance in `backend/.env` and an up-to-date production build (`npm run build`).
->>>>>>> a664ef8 (Add project README)
-
-
 app url : https://expo.dev/accounts/ruchi_singh_13/projects/personal-task-manager/builds/d5e7cf78-46c2-406e-8d53-14464b74709a
